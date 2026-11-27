@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🤖 DIO Agent
 
 > Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
@@ -140,3 +141,7 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+=======
+# dio-agente-especialista-em-cibersegurança
+Especialização do DIO Agent em análise de vulnerabilidades (AppSec), com foco em identificação de falhas, avaliação de riscos e recomendações de correção.
+>>>>>>> 810582c81b6bf57bfc6ef71b2513d506091f9d85
